@@ -34,6 +34,5 @@ WEbook, a Facebook clone, is a social media application that allows users to int
 ### 7. Production README (11/08/2021, 0.5 day)
 
 ## BONUS
-***
 ### Likes
 * Logged in users can like posts and comments
