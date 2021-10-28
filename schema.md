@@ -39,7 +39,7 @@
 | `body`              | text      | not null                       |
 | `author_id`         | integer   | not null, indexed, foreign key |
 | `post_id`           | integer   | not null, indexed, foreign key |
-| `parent_comment_id` | integer   | not null, indexed, foreign key |
+| `parent_comment_id` | integer   | optional, indexed, foreign key |
 | `created_at`        | datetime  | not null                       |
 | `updated_at`        | datetime  | not null                       |
 
