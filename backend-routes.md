@@ -6,7 +6,6 @@
 * `GET /api/users` - returns all users
 * `GET /api/users/:id` - returns a user
 * `PATCH /api/users/:id` - updates a user
-* `GET /api/users/:id/friends` - returns a user's friends list
 * `DELETE /api/users/:id` - delete a user
 * `POST /api/users` - sign up
 
@@ -21,13 +20,13 @@
 
 ## Comments
 * `POST /api/posts/:post_id/comments` - creates a comment on a post
-* `POST /api/posts/:post_id/comments/:comment_id/comments` - creates a comment on a comment **<- not sure if this is viable**
+* `POST /api/comments/:comment_id` - creates a comment on a comment
 * `PATCH /api/comments/:id` - edits a comment
 * `DELETE /api/comments/:id` - deletes a comment
 
 ## Likes
-* `POST /api/posts/:post_id/likes` - likes a post
-* `POST /api/comments/:comment_id/likes` - likes a comment
+* `POST /api/posts/:postId/like` - likes a post
+* `POST /api/comments/:commentId/like` - likes a comment
 * `DELETE /api/likes/:id` - deletes a like from a post or comment
 
 ## Friends
