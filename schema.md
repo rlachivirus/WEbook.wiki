@@ -38,6 +38,7 @@
 | `id`                | integer   | not null, primary key          |
 | `body`              | text      | not null                       |
 | `author_id`         | integer   | not null, indexed, foreign key |
+| `post_id`           | integer   | not null, indexed, foreign key |
 | `parent_comment_id` | integer   | not null, indexed, foreign key |
 | `created_at`        | datetime  | not null                       |
 | `updated_at`        | datetime  | not null                       |
@@ -68,15 +69,10 @@
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
 | `id`          | integer   | not null, primary key |
-| `liker_id`    | integer   | not null, indexed     |
-| `post_id`     | integer   | not null, indexed     |
-| `comment_id`  | integer   | not null, indexed     |
+| `like_id`     | integer   | not null, indexed     |
+| `like_type`   | string    | not null, indexed     |
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
 
-* index on `liker_id`
-* `liker_id` references `Users`
-* index on `post_id`
-* `post_id` references `Posts`
-* index on `comment_id`
-* `comment_id` references `Comments`
+* index on `like_id`
+* `like_id` references `Users,` 'Posts,' and 'Comments'
