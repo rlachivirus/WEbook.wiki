@@ -75,4 +75,4 @@
 | `updated_at`  | datetime  | not null              |
 
 * index on `like_id`
-* `like_id` references `Users,` 'Posts,' and 'Comments'
+* `like_id` references `Users,` `Posts,` and `Comments`
